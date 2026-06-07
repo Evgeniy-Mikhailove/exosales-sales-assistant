@@ -1,6 +1,6 @@
 ---
-name: exosales
-description: Use this skill when working with the ExoSales sales assistant product: run and verify the local app, generate anonymized CRM/follow-up/PPTX packages, update product materials, prepare GitHub publication, and protect source reference folders and sensitive data.
+name: "exosales"
+description: "Use this skill when working with the ExoSales sales assistant product: run and verify the local app, generate anonymized CRM/follow-up/PPTX packages, update product materials, prepare GitHub publication, and protect source reference folders and sensitive data."
 ---
 
 # ExoSales
