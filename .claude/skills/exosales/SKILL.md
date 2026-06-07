@@ -37,9 +37,7 @@ Internal course materials may mention the learning context only in files explici
 
 Treat reference folders as read-only. Do not edit, delete, rename, or "improve" them:
 
-- `F:\Desktop\Claude+Codex-memory\02-Проекты\AI-интеграция-в-отдел-продаж`
-- `F:\Desktop\ОБУЧЕНИЕ CLAUDE CODE ZEROCODER\Codex Поекты`
-- course folders under `F:\Desktop\ОБУЧЕНИЕ CLAUDE CODE ZEROCODER`
+## Тут нужно подставить своий файлы. Дать задание агенту или путь к директории
 
 Do not copy into the repository:
 
@@ -93,9 +91,9 @@ powershell -ExecutionPolicy Bypass -File .\tools\publish_github.ps1
 
 ## Local URLs
 
-- Landing: `http://127.0.0.1:8097`
-- Product module: `http://127.0.0.1:8097/demo`
-- Demo JSON: `http://127.0.0.1:8097/api/demo`
+- Landing: `ВСТАВИТЬ СВОИ ССЫЛКИ`
+- Product module: `ВСТАВИТЬ СВОИ ССЫЛКИ`
+- Demo JSON: `ВСТАВИТЬ СВОИ ССЫЛКИ`
 
 ## Standard Workflow
 
