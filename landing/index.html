@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ЭкзоПродажи - AI-экзоскелет отдела продаж</title>
+  <meta name="description" content="Локальный AI-модуль для CRM-резюме, follow-up и next action после контакта с клиентом.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">
+      <span class="brand-mark">EXO</span>
+      <span>ЭкзоПродажи</span>
+    </a>
+    <nav class="nav" aria-label="Навигация">
+      <a href="#problem">Боль</a>
+      <a href="#modules">Модули</a>
+      <a href="#demo">Демо</a>
+      <a href="#pilot">Пилот</a>
+      <a href="#docs">Материалы</a>
+    </nav>
+    <a class="header-cta" href="/demo">Запустить тест-драйв</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>AI-экзоскелет отдела продаж, который превращает контакт в управляемую сделку</h1>
+        <p>ExoSales помогает менеджеру после звонка быстро собрать CRM-резюме, follow-up клиенту, next action и презентационный пакет. Решение работает локально, без CRM-доступов и без клиентской базы.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="/demo">Запустить рабочий модуль</a>
+          <a class="button secondary" href="#demo">Посмотреть сценарий</a>
+        </div>
+        <div class="trust-line">
+          <span>Пилот 3-7 дней</span>
+          <span>1-3 менеджера</span>
+          <span>Обезличенные примеры</span>
+          <span>Локальный запуск</span>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Визуальная схема ExoSales">
+        <div class="exo-shell">
+          <div class="exo-node active">Контакт</div>
+          <div class="exo-line"></div>
+          <div class="exo-node">CRM</div>
+          <div class="exo-line"></div>
+          <div class="exo-node">Follow-up</div>
+          <div class="exo-line"></div>
+          <div class="exo-node">Next action</div>
+        </div>
+        <div class="visual-panel">
+          <span>Deal radar</span>
+          <strong>Сделка не висит в статусе. У неё есть следующий шаг.</strong>
+        </div>
+      </div>
+    </section>
+
+    <section id="problem" class="section">
+      <div class="section-heading">
+        <h2>После звонка сделка часто теряет форму</h2>
+        <p>Проблема не в отсутствии ещё одной системы, а в ручном разрыве между разговором, CRM, сообщением клиенту и контролем РОПа.</p>
+      </div>
+      <div class="pain-list">
+        <article>
+          <strong>Follow-up откладывается</strong>
+          <p>Менеджер долго вспоминает разговор и пишет сообщение уже после потери темпа.</p>
+        </article>
+        <article>
+          <strong>CRM заполняется формально</strong>
+          <p>В карточке появляется статус, но не видно боли клиента, договорённости и риска.</p>
+        </article>
+        <article>
+          <strong>Next action размыт</strong>
+          <p>Следующий шаг не имеет срока, ответственного и критерия выполнения.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="modules" class="section split-section">
+      <div>
+        <h2>Три модуля ExoSales</h2>
+        <p>В текущей версии реализовано Ядро Сделки: модуль, который принимает конспект контакта и собирает пакет для CRM, клиента и менеджера. Остальные модули описаны как продуктовая дорожная карта.</p>
+      </div>
+      <div class="module-stack">
+        <article>
+          <span>01</span>
+          <strong>ЭкзоГолос</strong>
+          <p>Сырой голос или текст менеджера превращается в чистый материал.</p>
+        </article>
+        <article class="selected">
+          <span>02</span>
+          <strong>Ядро Сделки</strong>
+          <p>Генерирует CRM-резюме, follow-up, next action и презентационный пакет.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <strong>Радар Сделок</strong>
+          <p>Проверяет качество CRM-комментариев и риск зависания сделки.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="demo" class="section demo-band">
+      <div class="section-heading">
+        <h2>Один обезличенный конспект превращается в пакет после встречи</h2>
+        <p>Рабочий сценарий можно запустить локально и показать команде или клиенту без передачи реальной клиентской базы.</p>
+      </div>
+      <div class="demo-grid">
+        <article>
+          <span>Вход</span>
+          <p>Сырой конспект менеджера после контакта с РОПом B2B-компании.</p>
+        </article>
+        <article>
+          <span>Обработка</span>
+          <p>AI-логика выделяет потребность, боли, next action и безопасный формат пилота.</p>
+        </article>
+        <article>
+          <span>Выход</span>
+          <p>CRM-резюме, сообщение клиенту, подсказка менеджеру и PPTX-презентация.</p>
+        </article>
+      </div>
+      <a class="button primary center-action" href="/demo">Открыть рабочий модуль</a>
+    </section>
+
+    <section id="pilot" class="section split-section">
+      <div>
+        <h2>Формат пилота</h2>
+        <p>Сначала проверяем скорость и качество на обезличенных материалах. CRM, n8n, Telegram-бот и dashboard подключаются только после подтверждения пользы.</p>
+      </div>
+      <div class="metric-table">
+        <div><strong>Скорость CRM</strong><span>до / после генерации</span></div>
+        <div><strong>Follow-up в день контакта</strong><span>доля сообщений без задержки</span></div>
+        <div><strong>Сделки с next action</strong><span>действие, срок, ответственный</span></div>
+        <div><strong>Качество контроля</strong><span>понятность для РОПа</span></div>
+      </div>
+    </section>
+
+    <section id="docs" class="section final-section">
+      <h2>Готово к пилотному запуску</h2>
+      <p>В репозитории есть README, project skill, продуктовые материалы, demo-данные, локальный запуск и скриншоты. Внешние материалы использованы только как read-only опыт.</p>
+      <a class="button secondary" href="/landing/privacy.html">Политика обработки данных</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>ExoSales / ЭкзоПродажи</span>
+    <a href="/landing/consent.html">Согласие на обработку данных</a>
+  </footer>
+</body>
+</html>

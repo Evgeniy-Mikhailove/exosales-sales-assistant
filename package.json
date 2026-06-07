@@ -1,0 +1,11 @@
+{
+  "name": "exosales-sales-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "screenshots": "node tools/make_screenshots.js"
+  },
+  "dependencies": {
+    "playwright": "^1.57.0"
+  }
+}

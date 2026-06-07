@@ -1,0 +1,2 @@
+# No required external Python packages.
+# ExoSales uses the Python standard library only.

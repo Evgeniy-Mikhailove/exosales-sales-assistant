@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Рабочий модуль ExoSales</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body class="app-body">
+  <header class="site-header">
+    <a class="brand" href="/">
+      <span class="brand-mark">EXO</span>
+      <span>ЭкзоПродажи</span>
+    </a>
+    <nav class="nav">
+      <a href="/">Лендинг</a>
+      <a href="/landing/privacy.html">Privacy</a>
+      <a href="/api/demo">Demo JSON</a>
+    </nav>
+  </header>
+
+  <main class="app-shell">
+    <section class="app-intro">
+      <h1>Ядро Сделки: CRM + follow-up + презентационный пакет</h1>
+      <p>Вставьте обезличенный конспект встречи или загрузите демо-кейс. Система соберёт пакет, который можно использовать для разбора сделки и следующего контакта с клиентом.</p>
+    </section>
+
+    <section class="workspace">
+      <form id="dealForm" class="input-panel">
+        <div class="panel-top">
+          <div>
+            <span>Вход</span>
+            <h2>Материал менеджера</h2>
+          </div>
+          <button type="button" class="ghost-button" id="loadDemo">Демо-кейс</button>
+        </div>
+
+        <label>Имя клиента
+          <input name="client_name" value="Александр" autocomplete="off">
+        </label>
+        <label>Компания
+          <input name="company" value="B2B-сервисная компания" autocomplete="off">
+        </label>
+        <label>Роль
+          <input name="role" value="РОП" autocomplete="off">
+        </label>
+        <label>Канал
+          <select name="channel">
+            <option>Telegram</option>
+            <option>WhatsApp</option>
+            <option>Email</option>
+            <option>CRM-комментарий</option>
+          </select>
+        </label>
+        <label>Контекст продукта
+          <textarea name="product_context" rows="4">ExoSales / ЭкзоПродажи: AI-модуль для отдела продаж. Пилот 3-7 дней, 1-3 менеджера, без CRM-интеграции и без доступа к клиентской базе.</textarea>
+        </label>
+        <label>Сырой конспект
+          <textarea name="source_text" rows="11">Созвонились с РОПом B2B-сервисной компании. В отделе около 18 менеджеров. После звонков follow-up пишут долго, CRM заполняют кто как, часто нет next action. РОП видит статус сделки, но не понимает суть разговора и риск зависания. Клиент хочет протестировать AI без доступа к CRM и без передачи персональных данных. Нужно показать результат на обезличенном примере и договориться о коротком пилоте.</textarea>
+        </label>
+        <label>Следующий контакт
+          <input name="next_contact" value="сегодня до 18:00" autocomplete="off">
+        </label>
+        <p class="privacy-note">Не вставляйте реальные телефоны, email, ID сделок, ключи, токены и клиентские базы.</p>
+        <div class="button-row">
+          <button class="button primary" type="submit">Собрать пакет после встречи</button>
+          <button class="button secondary" type="reset">Очистить</button>
+        </div>
+      </form>
+
+      <section class="result-panel" aria-live="polite">
+        <div class="panel-top">
+          <div>
+            <span>Выход</span>
+            <h2>Готовый пакет</h2>
+          </div>
+          <button class="ghost-button" type="button" id="copyCrm">Копировать CRM</button>
+        </div>
+        <div id="resultOutput" class="result-output empty-state">
+          <strong>Результат появится здесь</strong>
+          <p>После генерации будут доступны CRM-резюме, follow-up, next action, payload JSON и PPTX-презентация.</p>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
